@@ -31,12 +31,16 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
-
+<img width="1002" height="705" alt="WhatsApp Image 2026-12-05 at 7 31 28 PM" src="https://github.com/user-attachments/assets/04d42ed7-d6a7-4054-98d0-528ba462dc02" />
 ### Output:
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-05 at 7 33 07 PM" src="https://github.com/user-attachments/assets/36d460e8-505b-4821-a683-8bf163c2d0f3" />
 
 
-### Name:
-### Register Number:
+
+
+### Name:Selva Kumar C 
+### Register Number:26018659
+
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
